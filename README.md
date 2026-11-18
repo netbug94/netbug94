@@ -27,10 +27,9 @@
                                      |   Name: Ian Gastelum            |
                                      |   Location: México              |
                                      |   HP: 32y                       |
-                                     |   Kotlin/KMP: 5y                |
-                                     |   Compose/CMP: 5y               |
-                                     |   Android: 5y                   |
-                                     |   Linux: 10y                    |
+                                     |   Kotlin: 4y                    |
+                                     |   Compose: 4y                   |
+                                     |   Android: 4y                   |
                                      |                           [🌿]  |
                                      +---------------------------------+
 ```
