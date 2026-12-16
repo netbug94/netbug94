@@ -24,7 +24,7 @@
                                      |   |         `----'          |    ||
                                      |    +------------------------+    ||
                                      |                                 //
-                                     |   Name: Ian Gastelum            |
+                                     |   Name: Carlo Gastelum          |
                                      |   Location: México              |
                                      |   HP: 32y                       |
                                      |   Kotlin: 4y                    |
