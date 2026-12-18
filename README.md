@@ -27,9 +27,9 @@
                                      |   Name: Carlo Gastelum          |
                                      |   Location: México              |
                                      |   HP: 32y                       |
-                                     |   Kotlin: 3y                    |
-                                     |   Compose: 3y                   |
-                                     |   Android: 3y                   |
+                                     |   Kotlin: 4y                    |
+                                     |   Compose: 4y                   |
+                                     |   Android: 4y                   |
                                      |                           [🌿]  |
                                      +---------------------------------+
 ```
